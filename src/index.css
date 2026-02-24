@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #050505;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+.map-tiles-dark {
+  /* Invert Positron with boosted brightness so roads and terrain vividly pop */
+  filter: invert(100%) hue-rotate(180deg) brightness(130%) contrast(115%) saturate(120%);
+}
+
+.leaflet-container {
+  background: transparent !important;
+}
